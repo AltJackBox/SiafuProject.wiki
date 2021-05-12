@@ -8,6 +8,9 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Installation of the tools required to work on the node inside the Grid'5000 platform, which is used to realise tests of the code.
 - Learning of the basics of Cpp language
 
+### May 10th to May 12th 2021
+- Siafu, Controller and Simulation files rewrited using Cpp language
+- Reading of documentation regarding Context Simulation (https://webmail.etu.univ-grenoble-alpes.fr/service/home/~/?auth=co&loc=fr&id=29065&part=2 and https://webmail.etu.univ-grenoble-alpes.fr/service/home/~/?auth=co&loc=fr&id=29092&part=2)
 
 
 
