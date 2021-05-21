@@ -12,7 +12,11 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Siafu, Controller and Simulation files rewrited using Cpp language
 - Reading of documentation regarding Context Simulation (https://webmail.etu.univ-grenoble-alpes.fr/service/home/~/?auth=co&loc=fr&id=29065&part=2 and https://webmail.etu.univ-grenoble-alpes.fr/service/home/~/?auth=co&loc=fr&id=29092&part=2)
 
-
+### May 17th to May 21th 2021
+- New hierarchy for files, headers files are now inside the "include" repertory
+- Implementation of Progress, World
+- Started implementing SimulationData, researches regarding a library which let the user parse XML files (RapidXML). Essential for the interpretation of configuration files.
+- Presentation regarding the work done and Q&A
 
 
 
