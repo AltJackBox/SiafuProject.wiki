@@ -17,6 +17,7 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Implementation of Progress, World
 - Started implementing SimulationData, researches regarding a library which let the user parse XML files (RapidXML). Essential for the interpretation of configuration files.
 - Presentation regarding the work done and Q&A
+- New page added to the wiki (difficulties)
 
 
 
