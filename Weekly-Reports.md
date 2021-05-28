@@ -19,6 +19,11 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Presentation regarding the work done and Q&A
 - New page added to the wiki (difficulties)
 
+### May 25th to May 28th 2021
+- Implementation of SimulationData & DirectorySimulationData
+- Work on makefile, two folders added (obj for .o files, bin for binaries)
+- Corrections and tests of the first methods implemented (Siafu.cpp & Controller.cpp)
+
 
 
 
