@@ -24,6 +24,12 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Work on makefile, two folders added (obj for .o files, bin for binaries)
 - Corrections and tests of the first methods implemented (Siafu.cpp & Controller.cpp)
 
+### May 31th to June 4th 2021
+- Tests (t_Controller, t_Simulation)
+- Controller can handle thread creation, lauch and destruction (Simulation)
+- Debbugging Cpp using GDB
+- More work on Makefiles
+
 
 
 
