@@ -30,6 +30,10 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Debbugging Cpp using GDB
 - More work on Makefiles
 
+### June 7th to June 11th 2021
+- Oral presentation to head teacher (Arnaud Legrand)
+- CoordinateTools, Position, Gradient, Place, Publishable classes implemented
+
 
 
 
