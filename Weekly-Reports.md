@@ -34,6 +34,10 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Oral presentation to head teacher (Arnaud Legrand)
 - CoordinateTools, Position, Gradient, Place, Publishable classes implemented
 
+### June 14th to June 18th 2021
+- Implementation of classes contained inside siafu.model package (Agent and World)
+- Interpretation of png files (required to create map and places) using methods from the stb project : https://github.com/nothings/stb/blob/master/stb_image.h
+
 
 
 
