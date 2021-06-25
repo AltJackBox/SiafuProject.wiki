@@ -38,6 +38,12 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Implementation of classes contained inside siafu.model package (Agent and World)
 - Interpretation of png files (required to create map and places) using methods from the stb project : https://github.com/nothings/stb/blob/master/stb_image.h
 
+### June 21th to June 25th 2021
+- New makefile to compile tests
+- SimulationData, Controller, Simulation, World tests
+- Map interpretation
+- Started implementing World & Context Model (Thiago's part of the code)
+
 
 
 
