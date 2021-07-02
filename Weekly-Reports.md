@@ -44,6 +44,10 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Map interpretation
 - Started implementing World & Context Model (Thiago's part of the code)
 
+### June 28th to July 2th 2021
+- Finished implementing Thiago's part of the code (Agent/World Context & Constants)
+- Started implementing PersistentCachedMap used to save & load the Gradients used to construct the map inside files (using boost::serialization package)
+
 
 
 
