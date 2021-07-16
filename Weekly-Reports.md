@@ -48,6 +48,16 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Finished implementing Thiago's part of the code (Agent/World Context & Constants)
 - Started implementing PersistentCachedMap used to save & load the Gradients used to construct the map inside files (using boost::serialization package)
 
+### July 5th 2021 to July 9th 2021
+- Corrected PersistentCachedMap (using an other and simplier library called cereal)
+- Corrected Map generation using a File Comparator 
+- Presentation to the team
+
+### July 19th to July 23th 2021
+- Corrected Agents generation
+- Started correcting Agent/World models 
+- Both versions (Java/C++) put in "fixed scenario" mode (no random generation for the virus transmission) in order to conduct tests
+
 
 
 
