@@ -58,6 +58,13 @@ You will find here weekly reports regarding the work I have made during my 3 mou
 - Started correcting Agent/World models 
 - Both versions (Java/C++) put in "fixed scenario" mode (no random generation for the virus transmission) in order to conduct tests
 
+### July 26th to July 30th 2021
+- Corrected memory managment
+- Instauration of parallelization for the Gradient Generation
+- Conduct tests to output the difference of time using between C++ and Java version of the project
+- Optimization of the calculateGradients function, which was too time consuming compared to the Java version
+
+
 
 
 
